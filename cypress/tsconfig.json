@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["../src/*"],
+    },
+    "target": "es2023",
+    "module": "esnext",
+    "jsx": "react-jsx",
+    "types": ["cypress", "node"],
+  },
+  "include": ["**/*.ts", "**/*.tsx", "../src/**/*.ts", "../src/**/*.tsx"],
+}
